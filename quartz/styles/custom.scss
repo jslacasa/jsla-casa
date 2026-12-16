@@ -1,3 +1,15 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// Todo el texto un 25 % más grande: la base pasa de 16px a 20px y lo que usa rem
+// (texto, títulos, menús, pie) escala en la misma proporción.
+html {
+  font-size: 125%;
+}
+
+// Columna central de 720px en pantallas anchas:
+// 720 + 2 × 320 (barras laterales) + 2 × 5 (huecos) = 1370px de ancho máximo de página.
+.page {
+  max-width: 1370px;
+}

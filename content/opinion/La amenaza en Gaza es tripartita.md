@@ -1,15 +1,15 @@
 ---
 title: La amenaza en Gaza es tripartita
 date: 2023-11-17
-draft: true
+draft: false
 tags:
   - Gaza
   - Israel
   - Español
 author: Jesús
 ---
-![[Pasted image 20260701000454.png]]
-*City of Gaza. **Foto: Emad El Byed / Unsplash***
+![[pasted-image-20260701000454-(edited).png]]
+_City of Gaza. **Foto: Emad El Byed / Unsplash**_
 
 La población civil de la Franja de Gaza afronta hoy, en medio del conflicto entre Israel y Hamás, tres amenazas de distinta naturaleza que resultan igualmente peligrosas. Sin ningún orden en particular, solo el que me permite hilar la narración de forma más coherente, son: la respuesta del Gobierno israelí, la organización terrorista Hamás y la inacción de la comunidad internacional.
 
@@ -29,5 +29,4 @@ Y el tercero, se corresponde con los obstáculos a la evacuación de civiles de 
 
 Lo que me lleva a la tercera y última amenaza para la población de la Franja: la inacción y el cinismo de la comunidad internacional en lo que se refiere al desalojo y a dar refugio a la población civil de la Franja durante el conflicto. Como ciudadano europeo, me interpela directamente el contraste entre las declaraciones de líderes e instituciones internacionales en favor del pueblo palestino en la Franja con la inacción de los mismos a la hora de ofrecer soluciones. Hablo de países europeos, americanos y de la región MENA (Medio Oriente y Norte de África), que podrían dar asilo temporal a los desplazados de la Franja de Gaza. No es una idea loca, el caso más reciente es el de refugiados ucranianos desplazados por la guerra con Rusia. Europa ha acogido a casi 6 millones de ucranianos según los [datos que ofrece ACNUR](https://data2.unhcr.org/en/situations/ukraine). Si estamos de acuerdo en que la Franja de Gaza es un lugar inseguro (abundantes son las calificaciones de «mayor cárcel al aire libre» o de «ratonera»), si estamos de acuerdo en que la población civil no debe sufrir las consecuencias de la guerra; ofrezcámosles una solución.
 
-Seguramente no sea este el momento, pero un futuro proceso de paz solo será posible cuando los palestinos puedan vivir en su tierra de la Franja de Gaza y Cisjordania
-con dignidad, sin el yugo al cuello de las amenazas descritas.
+Seguramente no sea este el momento, pero un futuro proceso de paz solo será posible cuando los palestinos puedan vivir en su tierra de la Franja de Gaza y Cisjordania con dignidad, sin el yugo al cuello de las amenazas descritas.

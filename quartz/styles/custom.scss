@@ -5,11 +5,38 @@
 // Todo el texto un 25 % más grande: la base pasa de 16px a 20px y lo que usa rem
 // (texto, títulos, menús, pie) escala en la misma proporción.
 html {
-  font-size: 125%;
+  font-size: 120%;
 }
 
 // Columna central de 720px en pantallas anchas:
 // 720 + 2 × 320 (barras laterales) + 2 × 5 (huecos) = 1370px de ancho máximo de página.
 .page {
   max-width: 1370px;
+}
+
+// Enlaces de las notas sin pastilla: Quartz pone un fondo a los internos; aquí se quita.
+article a.internal {
+  background-color: transparent;
+  padding: 0;
+}
+
+// Enlaces de las notas sin negrita (Quartz los pone en semi-negrita, 600).
+article a {
+  // font-weight: $normalWeight;
+}
+
+// Título de la web como imagen: "Jesús" en una pastilla del color del acento, letras del color del fondo.
+// El texto "Jesús" sigue en el HTML para lectores de pantalla y buscadores, pero no se ve.
+// Las imágenes miden 1377 × 512 px: el ancho mantiene esa proporción.
+.page-title a {
+  display: block;
+  width: calc(3rem * 1377 / 512);
+  height: 3rem;
+  background: url("/static/logo-light.png") center / contain no-repeat;
+  font-size: 0;
+  color: transparent;
+}
+
+:root[saved-theme="dark"] .page-title a {
+  background-image: url("/static/logo-dark.png");
 }

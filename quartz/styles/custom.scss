@@ -27,11 +27,12 @@ article a {
 
 // Título de la web como imagen: "Jesús" en una pastilla del color del acento, letras del color del fondo.
 // El texto "Jesús" sigue en el HTML para lectores de pantalla y buscadores, pero no se ve.
-// Las imágenes miden 1377 × 512 px: el ancho mantiene esa proporción.
+// Las imágenes miden 1377 × 512 px y la letra ocupa el 78 % del alto (0.78 × 512 px).
+// Alto = 1.75rem / 0.78 para que la letra mida lo mismo que un título # (h1, 1.75rem).
 .page-title a {
   display: block;
-  width: calc(3rem * 1377 / 512);
-  height: 3rem;
+  height: calc(1.75rem / 0.78);
+  width: calc(1.75rem / 0.78 * 1377 / 512);
   background: url("/static/logo-light.png") center / contain no-repeat;
   font-size: 0;
   color: transparent;

@@ -7,7 +7,7 @@ tags:
   - Español
 ---
 ![[Pasted image 20260630234633.png]]
-_At the Unity Rally, a march against antisemitism held in San Francisco, an activist holds up a sign stating "OUR LOVE IS STRONGER THAN YOUR HATE". **Foto: Levi Meir Clancy / Unsplash**_
+_En el Unity Rally, una marcha contra el antisemitismo celebrada en San Francisco, una activista sostiene una pancarta que reza: «NUESTRO AMOR ES MÁS FUERTE QUE VUESTRO ODIO». **Foto: Levi Meir Clancy / Unsplash**_ 
 
 El [incidente ocurrido en Barcelona](https://elpais.com/espana/catalunya/2026-06-01/los-mossos-investigan-la-denuncia-de-dos-mujeres-judias-a-las-que-denegaron-el-acceso-a-una-sauna-por-lucir-una-estrella-de-david.html) , en el que dos mujeres denunciaron haber sido expulsadas de un local tras ser identificadas como judías, me llevó a reflexionar sobre la relación entre antisemitismo y antisionismo en actualidad, en particular en España.
 

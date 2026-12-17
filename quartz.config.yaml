@@ -23,16 +23,16 @@ configuration:
       body: Roboto
       code: IBM Plex Mono
     colors:
-      # Flexoki (stephango.com/flexoki): acento cyan solo en enlaces (600 en claro, 400 en oscuro).
+      # Base Flexoki (stephango.com/flexoki) con acento propio #1E8F5A (tono 152°) solo en enlaces.
       lightMode:
         light: "#FFFCF0" # paper
         lightgray: "#DAD8CE" # base-150
         gray: "#6F6E69" # base-600
         darkgray: "#100F0F" # black (texto)
         dark: "#100F0F" # black (títulos)
-        secondary: "#24837B" # cyan-600 (enlaces)
-        tertiary: "#164F4A" # cyan-800 (enlace al pasar el ratón)
-        highlight: rgba(36, 131, 123, 0.12) # cyan-600
+        secondary: "#1C8554" # acento oscurecido a 4,5:1 (enlaces)
+        tertiary: "#115133" # acento oscuro, 9:1 (enlace al pasar el ratón)
+        highlight: rgba(30, 143, 90, 0.12) # acento #1E8F5A
         textHighlight: "#D0A21540" # yellow-400
       darkMode:
         light: "#100F0F" # black
@@ -40,9 +40,9 @@ configuration:
         gray: "#878580" # base-500
         darkgray: "#CECDC3" # base-200 (texto)
         dark: "#CECDC3" # base-200 (títulos)
-        secondary: "#3AA99F" # cyan-400 (enlaces)
-        tertiary: "#87D3C3" # cyan-200 (enlace al pasar el ratón)
-        highlight: rgba(58, 169, 159, 0.15) # cyan-400
+        secondary: "#23A568" # acento aclarado a 6:1 (enlaces)
+        tertiary: "#48D995" # acento claro, 10,6:1 (enlace al pasar el ratón)
+        highlight: rgba(35, 165, 104, 0.15) # acento #23A568
         textHighlight: "#AD830166" # yellow-600
   links:
     markdownLinkResolution: shortest

@@ -99,3 +99,31 @@ article a {
 .page-header .breadcrumb-container {
   margin-top: 2rem;
 }
+
+// Listado de notas en las páginas de carpeta y de tag: los tags pasan de una tercera columna
+// a la derecha a una segunda línea bajo el título (columna del título). También en móvil,
+// donde Quartz los ocultaba. En las vistas previas al pasar el ratón siguen ocultos.
+// Con .page delante para ganar a los estilos del componente, que se cargan después.
+.page li.section-li > .section {
+  grid-template-columns: fit-content(8em) 1fr;
+
+  // En línea, sin viñetas, separados por un espacio y con letra un 20 % más pequeña.
+  & > .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.5em;
+    grid-column: 2;
+    margin-top: 0.25rem;
+    padding: 0;
+    list-style: none;
+    font-size: 0.8em;
+
+    & > li {
+      margin: 0;
+    }
+  }
+}
+
+.page .popover li.section-li > .section > .tags {
+  display: none;
+}

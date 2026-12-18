@@ -23,27 +23,28 @@ configuration:
       body: Roboto
       code: IBM Plex Mono
     colors:
-      # Base Flexoki (stephango.com/flexoki) con acento propio #1E8F5A (tono 152°) solo en enlaces.
+      # Paleta de GNOME Terminal: esquemas «GNOME claro» y «GNOME oscuro», acento en el verde
+      # de la paleta (#26A269; brillante #33DA7A). Grises de la paleta GNOME (Light 3/5, Dark 2/3).
       lightMode:
-        light: "#FFFCF0" # paper
-        lightgray: "#DAD8CE" # base-150
-        gray: "#6F6E69" # base-600
-        darkgray: "#100F0F" # black (texto)
-        dark: "#100F0F" # black (títulos)
-        secondary: "#1C8554" # acento oscurecido a 4,5:1 (enlaces)
-        tertiary: "#115133" # acento oscuro, 9:1 (enlace al pasar el ratón)
-        highlight: rgba(30, 143, 90, 0.12) # acento #1E8F5A
-        textHighlight: "#D0A21540" # yellow-400
+        light: "#FFFFFF" # fondo de «GNOME claro»
+        lightgray: "#DEDDDA" # Light 3 (bordes, fondo de código)
+        gray: "#5E5C64" # negro brillante de la paleta, 6,6:1
+        darkgray: "#171421" # texto de «GNOME claro»
+        dark: "#171421" # títulos
+        secondary: "#208757" # verde #26A269 oscurecido a 4,5:1 (enlace al pasar el ratón)
+        tertiary: "#145336" # verde oscuro, 9:1
+        highlight: rgba(38, 162, 105, 0.12) # verde #26A269
+        textHighlight: "#E9AD0C40" # amarillo brillante de la paleta
       darkMode:
-        light: "#100F0F" # black
-        lightgray: "#343331" # base-850
-        gray: "#878580" # base-500
-        darkgray: "#CECDC3" # base-200 (texto)
-        dark: "#CECDC3" # base-200 (títulos)
-        secondary: "#23A568" # acento aclarado a 6:1 (enlaces)
-        tertiary: "#48D995" # acento claro, 10,6:1 (enlace al pasar el ratón)
-        highlight: rgba(35, 165, 104, 0.15) # acento #23A568
-        textHighlight: "#AD830166" # yellow-600
+        light: "#171421" # fondo de «GNOME oscuro»
+        lightgray: "#3D3846" # Dark 3 (bordes, fondo de código)
+        gray: "#9A9996" # Light 5, 6,4:1
+        darkgray: "#D0CFCC" # texto de «GNOME oscuro»
+        dark: "#D0CFCC" # títulos
+        secondary: "#26A269" # verde de la paleta, 5,6:1 (enlace al pasar el ratón)
+        tertiary: "#33DA7A" # verde brillante de la paleta, 9,9:1
+        highlight: rgba(38, 162, 105, 0.15) # verde #26A269
+        textHighlight: "#E9AD0C55" # amarillo brillante de la paleta
   links:
     markdownLinkResolution: shortest
     openLinksInNewTab: true
@@ -157,6 +158,8 @@ plugins:
     enabled: true
   - source: "@quartz-community/folder-page"
     enabled: true
+    options:
+      showFolderCount: false # sin la línea «N items under this folder.»
   - source: "@quartz-community/tag-page"
     enabled: true
   - source: "@quartz-community/explorer"

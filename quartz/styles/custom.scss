@@ -5,7 +5,7 @@
 // Todo el texto un 25 % más grande: la base pasa de 16px a 20px y lo que usa rem
 // (texto, títulos, menús, pie) escala en la misma proporción.
 html {
-  font-size: 120%;
+  font-size: 115%;
 }
 
 // Columna central de 720px en pantallas anchas:
@@ -40,4 +40,22 @@ article a {
 
 :root[saved-theme="dark"] .page-title a {
   background-image: url("/static/logo-dark.png");
+}
+
+// Explorador sin título "Explorer" en ordenador (el botón que pliega la lista).
+// La lista se queda siempre visible; el botón de menú de móvil no cambia.
+.explorer .desktop-explorer {
+  display: none;
+}
+
+// Sin ese botón no se podría volver a desplegar la lista si quedara plegada:
+// fuera de móvil se muestra siempre. En móvil, el menú ☰ sigue funcionando igual.
+@media all and not ($mobile) {
+  .explorer.collapsed {
+    flex: 1 1 auto;
+  }
+  .explorer.collapsed > .explorer-content {
+    visibility: visible;
+    height: auto;
+  }
 }

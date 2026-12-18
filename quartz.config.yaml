@@ -172,11 +172,11 @@ plugins:
   - source: "@quartz-community/search"
     enabled: true
     layout:
-      position: left
+      position: header # barra superior de la columna central
       priority: 20
       group: toolbar
       groupOptions:
-        grow: true
+        grow: false # tamaño fijo, alineado a la derecha junto al selector de tema
   - source: "@quartz-community/backlinks"
     enabled: false
     layout:
@@ -200,18 +200,18 @@ plugins:
   - source: "@quartz-community/page-title"
     enabled: true
     layout:
-      position: left
+      position: header # barra superior de la columna central
       priority: 10
   - source: "@quartz-community/darkmode"
     enabled: true
     layout:
-      position: left
+      position: header # barra superior de la columna central
       priority: 30
       group: toolbar
   - source: "@quartz-community/reader-mode"
     enabled: false
     layout:
-      position: left
+      position: header # barra superior de la columna central
       priority: 35
       group: toolbar
   - source: "@quartz-community/breadcrumbs"
@@ -232,7 +232,10 @@ plugins:
     enabled: true
     options:
       links:
+        GitHub: https://github.com/jslacasa
         LinkedIn: https://www.linkedin.com/in/jslacasa/
+        Twitter: https://twitter.com/jslacasa
+        Contact: https://jsla.casa/contact
     layout:
       position: footer
       priority: 50

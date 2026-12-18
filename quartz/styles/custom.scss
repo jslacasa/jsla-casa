@@ -59,3 +59,27 @@ article a {
     height: auto;
   }
 }
+
+// Barra superior de la columna central (position: header): título, buscador y tema
+// en una sola fila, encima de las migas de pan. Buscador y tema alineados a la derecha.
+.page > #quartz-body .page-header header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1.5rem;
+
+  & > .flex-component {
+    flex: 1 1 auto;
+    justify-content: flex-end; // buscador y selector de tema pegados a la derecha
+  }
+
+  & .search {
+    width: 14rem;
+  }
+}
+
+// Mismo espacio entre la barra superior y las migas de pan (antes 0.75rem)
+// que entre las migas y el título de la página (.article-title: margin-top 2rem).
+.page-header .breadcrumb-container {
+  margin-top: 2rem;
+}

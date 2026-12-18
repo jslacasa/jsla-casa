@@ -20,9 +20,25 @@ article a.internal {
   padding: 0;
 }
 
-// Enlaces de las notas sin negrita (Quartz los pone en semi-negrita, 600).
+// Enlaces de las notas: letra normal (Quartz los pone en semi-negrita, 600), subrayados
+// y del color del texto; al pasar el ratón cambian al color del acento (secondary).
 article a {
-  // font-weight: $normalWeight;
+  font-weight: $normalWeight;
+  color: var(--darkgray);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+
+  &:hover {
+    color: var(--secondary);
+  }
+
+  // Enlaces internos rotos (nota que no existe): mismo estilo, más tenues.
+  &.internal.broken {
+    color: var(--darkgray);
+    &:hover {
+      color: var(--secondary);
+    }
+  }
 }
 
 // Título de la web como imagen: "Jesús" en una pastilla del color del acento, letras del color del fondo.

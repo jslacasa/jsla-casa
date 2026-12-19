@@ -35,7 +35,7 @@ My career is defined by two parallel and pivotal transitions: a <strong>professi
 ## Where to go next?
 
 - [[career/index|Career and Portfolio]] 
-- [[opinion/index|Opinion articles]] (mainly in Spanish, sorry!) 
+- [[opinion/index|Opinion articles]]
 - [[now|What I'm doing now]]
 - [[colophon|How I make this site]].
 

@@ -121,9 +121,28 @@ article a {
     & > li {
       margin: 0;
     }
+
+    // Pastilla: texto gray sobre fondo lightgray. No cambia de color al pasar el ratón.
+    & a.tag-link,
+    & a.tag-link:hover {
+      color: var(--gray);
+      background-color: var(--lightgray);
+      padding: 0.05em 0.5em;
+      border-radius: 5px;
+    }
+  }
+}
+
+// Títulos de las notas del listado en el color del texto; verdes al pasar el ratón.
+.page li.section-li > .section > .desc a {
+  color: var(--darkgray);
+
+  &:hover {
+    color: var(--secondary);
   }
 }
 
 .page .popover li.section-li > .section > .tags {
   display: none;
 }
+

@@ -23,28 +23,28 @@ configuration:
       body: Roboto
       code: IBM Plex Mono
     colors:
-      # Paleta de GNOME Terminal: esquemas «GNOME claro» y «GNOME oscuro», acento en el verde
-      # de la paleta (#26A269; brillante #33DA7A). Grises de la paleta GNOME (Light 3/5, Dark 2/3).
+      # Paleta «GNOME» de la terminal (gnome.palette): fondo, texto y verde (Color2) de cada tema.
+      # Grises de la misma paleta: Color7/Color8 y el fondo de la barra de título.
       lightMode:
-        light: "#FFFFFF" # fondo de «GNOME claro»
-        lightgray: "#DEDDDA" # Light 3 (bordes, fondo de código)
-        gray: "#5E5C64" # negro brillante de la paleta, 6,6:1
-        darkgray: "#171421" # texto de «GNOME claro»
-        dark: "#171421" # títulos
-        secondary: "#208757" # verde #26A269 oscurecido a 4,5:1 (enlace al pasar el ratón)
+        light: "#FFFFFF" # Background
+        lightgray: "#CFCFCF" # Color7 (bordes, fondo de código)
+        gray: "#5D5D5D" # Color8, 6,6:1
+        darkgray: "#1D1D20" # Foreground (texto)
+        dark: "#1D1D20" # Foreground (títulos)
+        secondary: "#208757" # verde Color2 #26A269 oscurecido a 4,5:1 (enlace al pasar el ratón)
         tertiary: "#145336" # verde oscuro, 9:1
-        highlight: rgba(38, 162, 105, 0.12) # verde #26A269
-        textHighlight: "#E9AD0C40" # amarillo brillante de la paleta
+        highlight: rgba(38, 162, 105, 0.12) # verde Color2 #26A269
+        textHighlight: "#E9AD0C40" # Color11 (amarillo brillante)
       darkMode:
-        light: "#171421" # fondo de «GNOME oscuro»
-        lightgray: "#3D3846" # Dark 3 (bordes, fondo de código)
-        gray: "#9A9996" # Light 5, 6,4:1
-        darkgray: "#D0CFCC" # texto de «GNOME oscuro»
-        dark: "#D0CFCC" # títulos
-        secondary: "#26A269" # verde de la paleta, 5,6:1 (enlace al pasar el ratón)
-        tertiary: "#33DA7A" # verde brillante de la paleta, 9,9:1
-        highlight: rgba(38, 162, 105, 0.15) # verde #26A269
-        textHighlight: "#E9AD0C55" # amarillo brillante de la paleta
+        light: "#1C1C1F" # Background
+        lightgray: "#2E2E32" # TitlebarBackground (bordes, fondo de código)
+        gray: "#C0BFBC" # Color7, 9,2:1
+        darkgray: "#FFFFFF" # Foreground (texto)
+        dark: "#FFFFFF" # Foreground (títulos)
+        secondary: "#2EC27E" # verde Color2, 7,4:1 (enlace al pasar el ratón)
+        tertiary: "#57E389" # verde brillante Color10, 10,3:1
+        highlight: rgba(46, 194, 126, 0.15) # verde Color2 #2EC27E
+        textHighlight: "#F8E45C40" # Color11 (amarillo brillante)
   links:
     markdownLinkResolution: shortest
     openLinksInNewTab: true

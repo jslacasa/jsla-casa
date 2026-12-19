@@ -5,7 +5,7 @@
 // Todo el texto un 25 % más grande: la base pasa de 16px a 20px y lo que usa rem
 // (texto, títulos, menús, pie) escala en la misma proporción.
 html {
-  font-size: 115%;
+  font-size: 120%;
 }
 
 // Columna central de 720px en pantallas anchas:
@@ -43,12 +43,12 @@ article a {
 
 // Título de la web como imagen: "Jesús" en una pastilla del color del acento, letras del color del fondo.
 // El texto "Jesús" sigue en el HTML para lectores de pantalla y buscadores, pero no se ve.
-// Las imágenes miden 1377 × 512 px y la letra ocupa el 78 % del alto (0.78 × 512 px).
+// Las imágenes miden 1391 × 512 px y la letra ocupa el 78 % del alto (0.78 × 512 px).
 // Alto = 1.75rem / 0.78 para que la letra mida lo mismo que un título # (h1, 1.75rem).
 .page-title a {
   display: block;
   height: calc(1.75rem / 0.78);
-  width: calc(1.75rem / 0.78 * 1377 / 512);
+  width: calc(1.75rem / 0.78 * 1391 / 512);
   background: url("/static/logo-light.png") center / contain no-repeat;
   font-size: 0;
   color: transparent;

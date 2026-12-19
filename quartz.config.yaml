@@ -20,7 +20,7 @@ configuration:
     cdnCaching: true
     typography:
       header: Schibsted Grotesk
-      body: Roboto
+      body: Noto Sans
       code: IBM Plex Mono
     colors:
       # Paleta «GNOME» de la terminal (gnome.palette): fondo, texto y verde (Color2) de cada tema.
@@ -222,7 +222,7 @@ plugins:
     layout:
       position: beforeBody
       priority: 5
-      condition: not-index
+      # Sin "condition: not-index": también en la portada, donde solo muestra «Home».
   - source: "@quartz-community/comments"
     enabled: false
     options:

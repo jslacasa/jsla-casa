@@ -92,6 +92,23 @@ article a {
   & .search {
     width: 14rem;
   }
+
+  // En móvil el buscador es solo la lupa: sin caja ni texto «Search», para que quepa
+  // el selector de tema. Al pulsarla se abre el buscador igual que antes.
+  @media all and ($mobile) {
+    & .search {
+      width: auto;
+    }
+    & .search > .search-button {
+      border: none;
+      padding: 0;
+      width: auto;
+
+      & > p {
+        display: none;
+      }
+    }
+  }
 }
 
 // Mismo espacio entre la barra superior y las migas de pan (antes 0.75rem)

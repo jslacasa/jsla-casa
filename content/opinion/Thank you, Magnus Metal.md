@@ -17,4 +17,4 @@ Magnus is full of wonderful people: brilliant professionals, generous colleagues
 
 A special thank you to my Physics and Metallurgy family, without whom I wouldn't be where I am today. Ofer, thank you for your constant support and your brilliant ideas all these years. Lee, thank you for everything; I've always admired your ability to see the whole system. Working side by side with you, and later following your lead, has been a real joy. And to everyone else on the team, David, Dudu, Shimon, Boris and Joshua: thank you, from the heart.
 
-I'll be cheering for Magnus Metal in everything that comes next. More news soon.
+I'll be cheering for Magnus Metal in everything that comes next. 

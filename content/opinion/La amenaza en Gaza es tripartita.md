@@ -3,8 +3,6 @@ title: La amenaza en Gaza es tripartita
 date: 2023-11-17
 draft: true
 tags:
-  - Gaza
-  - Israel
   - Español
 author: Jesús
 ---

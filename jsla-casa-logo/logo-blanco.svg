@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -4 830 308" role="img" aria-label="jsla.casa"><g fill="none" stroke="#FFFFFF" stroke-width="23" stroke-linecap="round" stroke-linejoin="round">
+<path d="M40 160 V262 A26 26 0 0 1 14 288 H8"/>
+<path d="M136 176 C130 165 120 160 109 160 C94 160 84 168 84 180 C84 194 96 197 110 200 C126 203 138 207 138 221 C138 233 126 240 110 240 C97 240 86 235 80 224"/>
+<path d="M180 240 V100 L490 12 L806 100"/>
+<circle cx="264" cy="200" r="40"/><path d="M304 160 V240"/>
+<path d="M450.8 170.3 A40 40 0 1 0 450.8 229.7"/>
+<circle cx="526" cy="200" r="40"/><path d="M566 160 V240"/>
+<path d="M658 176 C652 165 642 160 631 160 C616 160 606 168 606 180 C606 194 618 197 632 200 C648 203 660 207 660 221 C660 233 648 240 632 240 C619 240 608 235 602 224"/>
+<circle cx="736" cy="200" r="40"/><path d="M776 160 V240"/>
+</g>
+<circle cx="40" cy="120" r="15" fill="#FFFFFF"/>
+<circle cx="344" cy="236" r="16" fill="#FFFFFF"/></svg>

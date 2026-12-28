@@ -4,6 +4,7 @@ date: 2026-12-22
 draft: false
 tags:
   - English
+  - "#gratitude"
 ---
 A few weeks ago I said goodbye to Magnus Metal, and it still feels strange to write it.
 

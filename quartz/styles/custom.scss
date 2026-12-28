@@ -121,19 +121,22 @@ article a {
 // a la derecha a una segunda línea bajo el título (columna del título). También en móvil,
 // donde Quartz los ocultaba. En las vistas previas al pasar el ratón siguen ocultos.
 // Con .page delante para ganar a los estilos del componente, que se cargan después.
+// Columna de la fecha con ancho fijo (8em: cabe la fecha más larga, «Nov 17, 2023», más su
+// margen de 1em), para que todos los títulos empiecen en la misma posición.
 .page li.section-li > .section {
-  grid-template-columns: fit-content(8em) 1fr;
+  grid-template-columns: 8em 1fr;
 
   // En línea, sin viñetas, separados por un espacio y con letra un 20 % más pequeña.
   & > .tags {
     display: flex;
     flex-wrap: wrap;
+    justify-content: flex-start; // el plugin tag-list las alinea a la derecha
     gap: 0 0.5em;
     grid-column: 2;
     margin-top: 0.25rem;
     padding: 0;
     list-style: none;
-    font-size: 0.8em;
+    font-size: 0.65em;
 
     & > li {
       margin: 0;
@@ -163,3 +166,30 @@ article a {
   display: none;
 }
 
+
+// Etiquetas de cada página (plugin tag-list), justo encima del título. Mismo formato que
+// en el listado de las páginas de carpeta: en línea, letra al 65 %, pastilla gray sobre
+// lightgray, sin cambio de color al pasar el ratón. Si la página no tiene etiquetas,
+// el plugin no muestra nada.
+.page ul.tags[data-quartz-component="TagList"] {
+  gap: 0 0.5em;
+  margin: 2rem 0 0; // mismo hueco bajo las migas de pan que tenía el título
+  font-size: 0.65em;
+
+  // El título va pegado a las etiquetas (antes 2rem por encima).
+  & + .article-title {
+    margin-top: 0.5rem;
+  }
+
+  & > li {
+    margin: 0;
+  }
+
+  & a.tag-link,
+  & a.tag-link:hover {
+    color: var(--gray);
+    background-color: var(--lightgray);
+    padding: 0.05em 0.5em;
+    border-radius: 5px;
+  }
+}

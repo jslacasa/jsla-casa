@@ -4,6 +4,7 @@ date: 2026-06-10
 draft: false
 tags:
   - Español
+  - Antisemitismo
 ---
 ![[Pasted image 20260630234633.png]]
 _En el Unity Rally, una marcha contra el antisemitismo celebrada en San Francisco, una activista sostiene una pancarta que reza: «NUESTRO AMOR ES MÁS FUERTE QUE VUESTRO ODIO». **Foto: Levi Meir Clancy / Unsplash**_ 

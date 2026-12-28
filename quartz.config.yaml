@@ -196,10 +196,10 @@ plugins:
       position: beforeBody
       priority: 20
   - source: "@quartz-community/tag-list"
-    enabled: false
+    enabled: true
     layout:
       position: beforeBody
-      priority: 30
+      priority: 7 # entre las migas de pan (5) y el título (10): etiquetas justo encima del título
   - source: "@quartz-community/page-title"
     enabled: true
     layout:

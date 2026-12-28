@@ -199,7 +199,7 @@ plugins:
     enabled: true
     layout:
       position: beforeBody
-      priority: 7 # entre las migas de pan (5) y el título (10): etiquetas justo encima del título
+      priority: 30 # después de la fecha (content-meta, 20): etiquetas debajo de la fecha
   - source: "@quartz-community/page-title"
     enabled: true
     layout:

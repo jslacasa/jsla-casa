@@ -167,19 +167,21 @@ article a {
 }
 
 
-// Etiquetas de cada página (plugin tag-list), justo encima del título. Mismo formato que
+// Etiquetas de cada página (plugin tag-list), debajo de la fecha. Mismo formato que
 // en el listado de las páginas de carpeta: en línea, letra al 65 %, pastilla gray sobre
 // lightgray, sin cambio de color al pasar el ratón. Si la página no tiene etiquetas,
 // el plugin no muestra nada.
+// La fecha pierde su margen inferior cuando hay etiquetas debajo.
+.page .content-meta:has(+ ul.tags[data-quartz-component="TagList"]) {
+  margin-bottom: 0;
+}
+
 .page ul.tags[data-quartz-component="TagList"] {
   gap: 0 0.5em;
-  margin: 2rem 0 0; // mismo hueco bajo las migas de pan que tenía el título
+  // Sin margen entre la fecha y las etiquetas, igual que entre el título y la fecha
+  // (el título no tiene margen inferior y la fecha no tiene margen superior).
+  margin: 0;
   font-size: 0.65em;
-
-  // El título va pegado a las etiquetas (antes 2rem por encima).
-  & + .article-title {
-    margin-top: 0.5rem;
-  }
 
   & > li {
     margin: 0;

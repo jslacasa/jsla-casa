@@ -195,3 +195,92 @@ article a {
     border-radius: 5px;
   }
 }
+
+// Callouts «figura», «figura-izq» y «figura-der»: imagen al 50 % del ancho de línea con pie
+// de foto debajo. «figura» va centrada; «figura-izq» y «figura-der» flotan a la izquierda o
+// a la derecha, con el texto de los párrafos siguientes a su alrededor.
+// Uso en Obsidian:
+//   > [!figura] Pie de foto (admite **negrita**, _cursiva_ y enlaces)
+//   > ![[imagen.png]]
+// El título del callout es el pie de foto; Quartz lo pone antes de la imagen y aquí se
+// coloca debajo (column-reverse). Sin borde, fondo ni icono de callout.
+.callout:is([data-callout="figura"], [data-callout="figura-izq"], [data-callout="figura-der"]) {
+  --color: var(--gray);
+  display: flex;
+  flex-direction: column-reverse;
+  width: 50%;
+  margin: 1.5rem auto;
+  padding: 0;
+  border: none;
+  background: transparent;
+  overflow: visible;
+
+  & > .callout-content {
+    display: block;
+    overflow: visible;
+
+    & p {
+      margin: 0;
+    }
+
+    & img {
+      display: block;
+      width: 100%;
+      margin: 0;
+    }
+  }
+
+  & > .callout-title {
+    display: block;
+    padding: 0.5rem 0 0;
+    color: var(--gray);
+    font-size: 0.85em;
+    line-height: 1.4;
+    text-align: center;
+
+    & > .callout-icon,
+    & > .fold-callout-icon {
+      display: none;
+    }
+
+    // Quartz pone el título de los callouts en negrita y del color del tipo (azul por defecto).
+    & .callout-title-inner,
+    & .callout-title-inner > p {
+      color: var(--gray);
+      font-weight: $normalWeight;
+      line-height: 1.4;
+    }
+
+    & .callout-title-inner strong {
+      font-weight: $semiBoldWeight;
+    }
+  }
+
+  // En móvil, a todo el ancho y sin flotar: al 50 % quedaría demasiado pequeña.
+  @media all and ($mobile) {
+    width: 100%;
+  }
+}
+
+// La centrada siempre va por debajo de cualquier figura flotante anterior.
+.callout[data-callout="figura"] {
+  clear: both;
+}
+
+// Flotantes: el margen del lado del texto lo separa de la imagen.
+.callout[data-callout="figura-izq"] {
+  float: left;
+  margin: 0.4rem 1.5rem 1rem 0;
+}
+
+.callout[data-callout="figura-der"] {
+  float: right;
+  margin: 0.4rem 0 1rem 1.5rem;
+}
+
+@media all and ($mobile) {
+  .callout:is([data-callout="figura-izq"], [data-callout="figura-der"]) {
+    float: none;
+    margin: 1.5rem auto;
+  }
+}

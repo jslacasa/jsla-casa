@@ -235,10 +235,10 @@ plugins:
     enabled: true
     options:
       links:
-        GitHub: https://github.com/jslacasa
-        LinkedIn: https://www.linkedin.com/in/jslacasa/
-        Twitter: https://twitter.com/jslacasa
-        Contact: https://jsla.casa/contact
+        # GitHub: https://github.com/jslacasa
+        # LinkedIn: https://www.linkedin.com/in/jslacasa/
+        # Twitter: https://twitter.com/jslacasa
+        # Contact: https://jsla.casa/contact
     layout:
       position: footer
       priority: 50

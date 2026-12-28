@@ -8,8 +8,9 @@ tags:
   - "#Israel"
 author: Jesús
 ---
-![[pasted-image-20260701000454-(edited).png]]
-_City of Gaza. **Foto: Emad El Byed / Unsplash**_
+
+> [!figura-der] City of Gaza. **Foto: Emad El Byed / Unsplash**
+> ![[pasted-image-20260701000454-(edited).png]]
 
 La población civil de la Franja de Gaza afronta hoy, en medio del conflicto entre Israel y Hamás, tres amenazas de distinta naturaleza que resultan igualmente peligrosas. Sin ningún orden en particular, solo el que me permite hilar la narración de forma más coherente, son: la respuesta del Gobierno israelí, la organización terrorista Hamás y la inacción de la comunidad internacional.
 
